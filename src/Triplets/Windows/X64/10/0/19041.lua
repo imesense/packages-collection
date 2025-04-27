@@ -2,42 +2,63 @@ local module = {
     Name = "Windows.X64.10.0.19041"
 }
 
-module.Commands = {
-    Git = "git",
-    SevenZip = "/bin/7za.exe",
-
-    CMake = "cmake",
-    CTest = "ctest",
-    CPack = "cpack",
-
-    NuGet = "nuget"
-}
-
+-- System
 module.System = {
+    Type = "Windows",
     Name = "Windows",
-    Platform = "x64"
-}
-
-module.WindowsSdk = {
     Version = "10.0.19041.0",
-    Subsystem = ""
+    Subsystem = "Desktop",
+
+    Host = {
+        Platform = "x64"
+    },
+    Target = {
+        Platform = "x64"
+    }
 }
 
+-- Visual Studio
 module.VisualStudio = {
-    Version = "17",
-    Year = "2022"
+    Version = "2022",
+    VersionMajor = "17"
 }
-
+-- Visual C++
 module.VisualCpp = {
     Version = "14.43",
     Platform = "amd64"
 }
 
-module.RuntimeID =
-    "win" .. module.WindowsSdk.Version ..
-    "-" .. module.System.Platform
+-- Git
+module.Git = {
+    Command = "git"
+}
 
-module.CMakeGenerator =
-    "Visual Studio " .. module.VisualStudio.Version .. " " .. module.VisualStudio.Year
+-- CMake
+module.CMake = {
+    Command = "cmake.exe",
+    Generator = {
+        Name = "Visual Studio " .. module.VisualStudio.VersionMajor .. " " .. module.VisualStudio.Version,
+        Target = module.System.Target.Platform
+    }
+}
+-- CTest
+module.CTest = {
+    Command = "ctest.exe"
+}
+-- CPack
+module.CPack = {
+    Command = "cpack.exe"
+}
+
+-- 7-Zip
+module.SevenZip = {
+    Command = "7za.exe"
+}
+
+-- NuGet
+module.NuGet = {
+    Command = "nuget.exe",
+    RuntimeID = "win" .. module.System.Version .. "-" .. module.System.Target.Platform
+}
 
 return module

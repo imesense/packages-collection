@@ -1,29 +1,49 @@
 local module = {
-    Name = "MacOS.arm64.11.0"
+    Name = "MacOS.Arm64.11.0"
 }
 
-module.Commands = {
-    Git = "git",
-    SevenZip = "7za",
-
-    CMake = "cmake",
-    CTest = "ctest",
-    CPack = "cpack",
-
-    NuGet = "nuget"
-}
-
+-- System
 module.System = {
+    Type = "Darwin",
     Name = "MacOS",
-    Platform = "arm64",
-    Version = "11.0"
+    Version = "11.0",
+
+    Host = {
+        Platform = "arm64"
+    },
+    Target = {
+        Platform = "arm64"
+    }
 }
 
-module.RuntimeID =
-    "osx." .. module.System.Version ..
-    "-" .. module.System.Platform
+-- Git
+module.Git = {
+    Command = "git"
+}
 
-module.CMakeGenerator =
-    "Xcode"
+-- CMake
+module.CMake = {
+    Command = "cmake",
+    Generator = "Xcode"
+}
+-- CTest
+module.CTest = {
+    Command = "ctest"
+}
+-- CPack
+module.CPack = {
+    Command = "cpack"
+}
+
+-- 7-Zip
+module.SevenZip = {
+    Command = "7za"
+}
+
+-- NuGet
+module.NuGet = {
+    Command = "nuget",
+    RuntimeID = "osx." .. module.System.Version .. "-" .. module.System.Target.Platform
+}
 
 return module
