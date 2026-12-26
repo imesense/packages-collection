@@ -1,0 +1,10 @@
+{
+    "$schema": "./schema/package-catalog.schema.json",
+    "schemaVersion": 1,
+    "packages": [
+        {
+            "id": "ogg",
+            "package": "src/ogg/v1.3.6-0"
+        }
+    ]
+}
