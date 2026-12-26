@@ -11,3 +11,4 @@ archived, and update the description when the capability purpose changes.
 
 - [`common-package-schemas`](./common-package-schemas/spec.md) - JSON Schema contracts for the package catalog, the main package manifest and artifact manifests.
 - [`common-package-example`](./common-package-example/spec.md) - complete example package that exercises every schema field and serves as the package README template.
+- [`common-package-catalog`](./common-package-catalog/spec.md) - root package catalog and root README sections exposing it.

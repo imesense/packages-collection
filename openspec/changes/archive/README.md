@@ -10,3 +10,4 @@ proposal.
 ## Changes
 
 - [`2026-12-26-add-common-package-schemas`](./2026-12-26-add-common-package-schemas/proposal.md) - package schemas and example package.
+- [`2026-12-26-add-common-package-catalog`](./2026-12-26-add-common-package-catalog/proposal.md) - root package catalog and README sections.
