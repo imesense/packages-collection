@@ -20,3 +20,6 @@ build*/
 # System cache
 Thumbs.db
 .DS_Store
+
+# Local skills
+/.agents/skills
