@@ -16,6 +16,8 @@ Monorepository for custom build recipes and manifests of various provided packag
 
 - Ogg
   - [1.3.6-0](./src/ogg/v1.3.6-0/README.md#cmake)
+- Vorbis
+  - [1.3.7-0](./src/vorbis/v1.3.7-0/README.md#cmake)
 
 ### Vcpkg
 

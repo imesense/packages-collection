@@ -5,6 +5,10 @@
         {
             "id": "ogg",
             "package": "src/ogg/v1.3.6-0"
+        },
+        {
+            "id": "vorbis",
+            "package": "src/vorbis/v1.3.7-0"
         }
     ]
 }

@@ -12,3 +12,4 @@ proposal.
 - [`2026-12-26-add-common-package-schemas`](./2026-12-26-add-common-package-schemas/proposal.md) - package schemas and example package.
 - [`2026-12-26-add-common-package-catalog`](./2026-12-26-add-common-package-catalog/proposal.md) - root package catalog and README sections.
 - [`2026-12-26-add-ogg-package-files`](./2026-12-26-add-ogg-package-files/proposal.md) - Ogg 1.3.6-0 package files and consumer tests.
+- [`2026-12-26-add-vorbis-package-files`](./2026-12-26-add-vorbis-package-files/proposal.md) - Vorbis 1.3.7-0 package files and consumer tests.

@@ -15,3 +15,5 @@ archived, and update the description when the capability purpose changes.
 - [`common-package-tests`](./common-package-tests/spec.md) - common conventions for standalone CMake consumer tests.
 - [`ogg-package-manifests`](./ogg-package-manifests/spec.md) - manifests, README and catalog registration for the Ogg 1.3.6-0 package.
 - [`ogg-package-tests`](./ogg-package-tests/spec.md) - consumer tests for the Ogg 1.3.6-0 package.
+- [`vorbis-package-manifests`](./vorbis-package-manifests/spec.md) - manifests, README and catalog registration for the Vorbis 1.3.7-0 package.
+- [`vorbis-package-tests`](./vorbis-package-tests/spec.md) - consumer tests for the Vorbis 1.3.7-0 package.
