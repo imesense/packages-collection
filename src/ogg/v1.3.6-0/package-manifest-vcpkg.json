@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/package-manifest-vcpkg.schema.json",
+    "type": "vcpkg",
+    "port": "libogg",
+    "version": "1.3.6",
+    "registry": {
+        "type": "filesystem",
+        "url": "https://github.com/imesense/vcpkg-ports-registry",
+        "reference": "default",
+        "path": "ports/libogg/1.3.6"
+    }
+}

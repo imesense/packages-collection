@@ -1,0 +1,57 @@
+{
+    "$schema": "../../../schema/package-manifest-cmake.schema.json",
+    "type": "cmake",
+    "version": "1.3.6",
+    "package": "Ogg",
+    "config": "OggConfig.cmake",
+    "namespace": "Ogg",
+    "components": [],
+    "targets": [
+        "Ogg::ogg"
+    ],
+    "build": {
+        "system": "cmake",
+        "minimumVersion": "3.10",
+        "generators": [
+            "Visual Studio 17 2022",
+            "Xcode",
+            "Ninja",
+            "Ninja Multi-Config",
+            "Unix Makefiles"
+        ],
+        "hostSystems": [
+            "windows",
+            "linux",
+            "macos"
+        ],
+        "targetSystems": [
+            "windows",
+            "linux",
+            "macos"
+        ],
+        "architectures": [
+            "x64",
+            "arm64"
+        ],
+        "options": {
+            "BUILD_SHARED_LIBS": true,
+            "INSTALL_DOCS": false,
+            "BUILD_TESTING": false
+        },
+        "platformOptions": {
+            "windows": {
+                "CMAKE_SYSTEM_VERSION": "10.0.19041.0"
+            },
+            "macos": {
+                "CMAKE_OSX_DEPLOYMENT_TARGET": "10.15"
+            }
+        }
+    },
+    "install": {
+        "include": "include",
+        "bin": "bin",
+        "lib": "lib",
+        "cmake": "lib/cmake/Ogg",
+        "pkgconfig": "lib/pkgconfig"
+    }
+}
