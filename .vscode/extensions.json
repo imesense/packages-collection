@@ -1,12 +1,8 @@
 {
     "recommendations": [
-        "ms-vscode.cmake-tools",
-        "ms-vscode.makefile-tools",
-
+        "DavidAnson.vscode-markdownlint",
         "redhat.vscode-xml",
         "redhat.vscode-yaml",
-        "willasm.rc-script",
-
-        "DavidAnson.vscode-markdownlint"
+        "ms-vscode.cmake-tools"
     ]
 }

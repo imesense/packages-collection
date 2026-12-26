@@ -6,12 +6,18 @@
         }
     ],
 
-    "settings": {
-        "files.associations": {
-            "**/*.rockspec": "lua"
-        },
+    "extensions": {
+        "recommendations": [
+            "DavidAnson.vscode-markdownlint",
+            "redhat.vscode-xml",
+            "redhat.vscode-yaml",
+            "ms-vscode.cmake-tools"
+        ]
+    },
 
+    "settings": {
         "cmake.configureOnOpen": false,
+        "cmake.autoDetectSourceDirectory": false,
 
         "dotnet.defaultSolution": "disable",
 
