@@ -15,5 +15,7 @@
 
     "[yaml]": {
         "editor.defaultFormatter": "redhat.vscode-yaml"
-    }
+    },
+
+    "cmake.autoDetectSourceDirectory": false
 }

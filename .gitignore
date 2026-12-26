@@ -15,6 +15,7 @@ dep/
 # Build results
 obj/
 out/
+build*/
 
 # System cache
 Thumbs.db

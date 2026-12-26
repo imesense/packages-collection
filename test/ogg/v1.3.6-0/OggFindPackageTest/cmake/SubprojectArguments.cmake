@@ -1,0 +1,25 @@
+get_property(_is_multi_config GLOBAL PROPERTY GENERATOR_IS_MULTI_CONFIG)
+
+set(_subproject_configure_args
+    CMAKE_GENERATOR "${CMAKE_GENERATOR}"
+)
+if(CMAKE_GENERATOR_PLATFORM)
+    list(APPEND _subproject_configure_args CMAKE_GENERATOR_PLATFORM "${CMAKE_GENERATOR_PLATFORM}")
+endif()
+if(CMAKE_GENERATOR_TOOLSET)
+    list(APPEND _subproject_configure_args CMAKE_GENERATOR_TOOLSET "${CMAKE_GENERATOR_TOOLSET}")
+endif()
+if(CMAKE_GENERATOR_INSTANCE)
+    list(APPEND _subproject_configure_args CMAKE_GENERATOR_INSTANCE "${CMAKE_GENERATOR_INSTANCE}")
+endif()
+
+set(_subproject_cmake_args)
+if(CMAKE_TOOLCHAIN_FILE)
+    list(APPEND _subproject_cmake_args "-DCMAKE_TOOLCHAIN_FILE=${CMAKE_TOOLCHAIN_FILE}")
+endif()
+if(CMAKE_C_COMPILER)
+    list(APPEND _subproject_cmake_args "-DCMAKE_C_COMPILER=${CMAKE_C_COMPILER}")
+endif()
+if(CMAKE_BUILD_TYPE)
+    list(APPEND _subproject_cmake_args "-DCMAKE_BUILD_TYPE=${CMAKE_BUILD_TYPE}")
+endif()
