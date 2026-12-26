@@ -1,0 +1,23 @@
+{
+    "$schema": "../../../schema/package-manifest-nuget.schema.json",
+    "type": "nuget",
+    "id": "ImeSense.ExamplePackage",
+    "version": "1.2.3.0",
+    "feed": "https://api.nuget.org/v3/index.json",
+    "packageTypes": [
+        "Dependency"
+    ],
+    "symbols": {
+        "format": "snupkg"
+    },
+    "targetFrameworks": [
+        "net8.0",
+        "netstandard2.0"
+    ],
+    "dependencies": [
+        {
+            "id": "ImeSense.ExampleDependency",
+            "version": "1.0.0"
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://github.com/imesense-packages/packages-collection/schema/package-manifest-nuget.schema.json",
+    "title": "NuGet artifact",
+    "type": "object",
+    "required": [
+        "type",
+        "id",
+        "version",
+        "feed"
+    ],
+    "properties": {
+        "type": {
+            "const": "nuget"
+        },
+        "id": {
+            "type": "string",
+            "minLength": 1
+        },
+        "version": {
+            "type": "string",
+            "minLength": 1
+        },
+        "feed": {
+            "type": "string",
+            "format": "uri"
+        },
+        "packageTypes": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "minLength": 1
+            }
+        },
+        "symbols": {
+            "type": "object",
+            "required": [
+                "format"
+            ],
+            "properties": {
+                "format": {
+                    "type": "string",
+                    "enum": [
+                        "snupkg",
+                        "symbols.nupkg"
+                    ]
+                }
+            },
+            "additionalProperties": true
+        },
+        "targetFrameworks": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "minLength": 1
+            }
+        },
+        "dependencies": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": [
+                    "id"
+                ],
+                "properties": {
+                    "id": {
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "version": {
+                        "type": "string",
+                        "minLength": 1
+                    }
+                },
+                "additionalProperties": true
+            }
+        }
+    },
+    "additionalProperties": true
+}

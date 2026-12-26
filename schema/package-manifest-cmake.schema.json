@@ -1,0 +1,175 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://github.com/imesense-packages/packages-collection/schema/package-manifest-cmake.schema.json",
+    "title": "CMake artifact",
+    "type": "object",
+    "required": [
+        "type"
+    ],
+    "properties": {
+        "type": {
+            "const": "cmake"
+        },
+        "version": {
+            "type": "string"
+        },
+        "package": {
+            "type": "string",
+            "minLength": 1,
+            "description": "CMake package name used by find_package"
+        },
+        "config": {
+            "type": "string"
+        },
+        "namespace": {
+            "type": "string",
+            "minLength": 1
+        },
+        "components": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "minLength": 1
+            }
+        },
+        "targets": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "minLength": 1
+            }
+        },
+        "build": {
+            "type": "object",
+            "properties": {
+                "system": {
+                    "type": "string"
+                },
+                "minimumVersion": {
+                    "type": "string"
+                },
+                "generators": {
+                    "type": "array",
+                    "description": "Allowed CMake generators; a single entry restricts the build to that generator",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1
+                    }
+                },
+                "hostSystems": {
+                    "type": "array",
+                    "description": "Operating systems on which the build is allowed to run",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1
+                    }
+                },
+                "targetSystems": {
+                    "type": "array",
+                    "description": "Target operating systems the build can produce binaries for",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1
+                    }
+                },
+                "architectures": {
+                    "type": "array",
+                    "description": "Target architectures the build can produce binaries for",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1
+                    }
+                },
+                "toolchainFile": {
+                    "type": "string"
+                },
+                "configurations": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1
+                    }
+                },
+                "buildType": {
+                    "type": "string"
+                },
+                "presets": {
+                    "type": "string"
+                },
+                "environment": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "string"
+                    }
+                },
+                "options": {
+                    "type": "object",
+                    "description": "CMake cache options",
+                    "additionalProperties": {
+                        "type": [
+                            "string",
+                            "boolean",
+                            "number"
+                        ]
+                    }
+                },
+                "platformOptions": {
+                    "type": "object",
+                    "description": "Platform-specific CMake cache options keyed by platform",
+                    "additionalProperties": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "type": [
+                                "string",
+                                "boolean",
+                                "number"
+                            ]
+                        }
+                    }
+                }
+            },
+            "additionalProperties": true
+        },
+        "install": {
+            "type": "object",
+            "description": "Optional install layout entries; any subset may be present depending on what the project installs",
+            "properties": {
+                "include": {
+                    "type": "string"
+                },
+                "bin": {
+                    "type": "string"
+                },
+                "lib": {
+                    "type": "string"
+                },
+                "cmake": {
+                    "type": "string"
+                },
+                "pkgconfig": {
+                    "type": "string"
+                },
+                "share": {
+                    "type": "string"
+                },
+                "doc": {
+                    "type": "string"
+                },
+                "license": {
+                    "type": "string"
+                },
+                "pdb": {
+                    "type": "string"
+                },
+                "libexec": {
+                    "type": "string"
+                },
+                "data": {
+                    "type": "string"
+                }
+            },
+            "additionalProperties": true
+        }
+    },
+    "additionalProperties": true
+}

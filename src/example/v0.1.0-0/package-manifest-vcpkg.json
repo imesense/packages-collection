@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/package-manifest-vcpkg.schema.json",
+    "type": "vcpkg",
+    "port": "example-package",
+    "version": "1.2.3",
+    "revision": 1,
+    "registry": {
+        "type": "git",
+        "url": "https://github.com/imesense-packages/vcpkg-registry.git",
+        "reference": "v1.2.3",
+        "baseline": "0123456789abcdef0123456789abcdef01234567"
+    }
+}

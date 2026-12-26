@@ -1,0 +1,90 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://github.com/imesense-packages/packages-collection/schema/package-manifest-vcpkg.schema.json",
+    "title": "Vcpkg artifact",
+    "type": "object",
+    "required": [
+        "type",
+        "port",
+        "registry"
+    ],
+    "properties": {
+        "type": {
+            "const": "vcpkg"
+        },
+        "port": {
+            "type": "string",
+            "minLength": 1
+        },
+        "version": {
+            "type": "string"
+        },
+        "revision": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Vcpkg port revision (port-version) for an unchanged upstream version"
+        },
+        "registry": {
+            "oneOf": [
+                {
+                    "$ref": "#/$defs/gitRegistry"
+                },
+                {
+                    "$ref": "#/$defs/filesystemRegistry"
+                }
+            ]
+        }
+    },
+    "$defs": {
+        "gitRegistry": {
+            "type": "object",
+            "required": [
+                "type",
+                "url",
+                "baseline"
+            ],
+            "properties": {
+                "type": {
+                    "const": "git"
+                },
+                "url": {
+                    "type": "string",
+                    "format": "uri"
+                },
+                "reference": {
+                    "type": "string"
+                },
+                "baseline": {
+                    "type": "string",
+                    "minLength": 1
+                }
+            },
+            "additionalProperties": true
+        },
+        "filesystemRegistry": {
+            "type": "object",
+            "required": [
+                "type",
+                "path"
+            ],
+            "properties": {
+                "type": {
+                    "const": "filesystem"
+                },
+                "url": {
+                    "type": "string",
+                    "format": "uri"
+                },
+                "reference": {
+                    "type": "string"
+                },
+                "path": {
+                    "type": "string",
+                    "minLength": 1
+                }
+            },
+            "additionalProperties": true
+        }
+    },
+    "additionalProperties": true
+}

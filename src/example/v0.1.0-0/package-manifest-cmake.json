@@ -1,0 +1,76 @@
+{
+    "$schema": "../../../schema/package-manifest-cmake.schema.json",
+    "type": "cmake",
+    "version": "1.2.3",
+    "package": "ExamplePackage",
+    "config": "ExamplePackageConfig.cmake",
+    "namespace": "Example",
+    "components": [
+        "core",
+        "headers"
+    ],
+    "targets": [
+        "Example::example-package",
+        "Example::example-package-headers"
+    ],
+    "build": {
+        "system": "cmake",
+        "minimumVersion": "3.20",
+        "generators": [
+            "Visual Studio 17 2022",
+            "Ninja"
+        ],
+        "hostSystems": [
+            "windows",
+            "linux",
+            "macos"
+        ],
+        "targetSystems": [
+            "windows",
+            "linux",
+            "macos"
+        ],
+        "architectures": [
+            "x64",
+            "arm64"
+        ],
+        "toolchainFile": "cmake/toolchain.cmake",
+        "configurations": [
+            "Debug",
+            "Release"
+        ],
+        "buildType": "Release",
+        "presets": "default",
+        "environment": {
+            "VCPKG_ROOT": "C:/vcpkg"
+        },
+        "options": {
+            "BUILD_SHARED_LIBS": true,
+            "INSTALL_DOCS": false,
+            "BUILD_TESTING": false,
+            "CMAKE_C_STANDARD": 99,
+            "EXAMPLE_FEATURE": "enabled"
+        },
+        "platformOptions": {
+            "windows": {
+                "CMAKE_SYSTEM_VERSION": "10.0.19041.0"
+            },
+            "macos": {
+                "CMAKE_OSX_DEPLOYMENT_TARGET": "10.15"
+            }
+        }
+    },
+    "install": {
+        "include": "include",
+        "bin": "bin",
+        "lib": "lib",
+        "cmake": "lib/cmake/ExamplePackage",
+        "pkgconfig": "lib/pkgconfig",
+        "share": "share/ExamplePackage",
+        "doc": "doc/ExamplePackage",
+        "license": "share/licenses/ExamplePackage",
+        "pdb": "lib/pdb",
+        "libexec": "libexec",
+        "data": "share/ExamplePackage/data"
+    }
+}
