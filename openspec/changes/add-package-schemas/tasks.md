@@ -1,4 +1,4 @@
-# Tasks
+﻿# Tasks
 
 ## 1. Core schemas
 
@@ -23,10 +23,24 @@
 - [x] 2.4 Review schema `description` fields and verify they stay generic with no
   tool-specific option names or concrete examples
 
-## 3. Verification
+## 3. Example package
 
-- [ ] 3.1 Verify manifests in `src/example/v0.1.0-0` reference the matching
+- [x] 3.1 Confirm `src/example/v0.1.0-0/package-manifest.json` populates the
+  main manifest fields (identity, source, dependencies with revision and
+  optional flag, tests, artifacts)
+- [x] 3.2 Confirm `src/example/v0.1.0-0/package-manifest-cmake.json` exercises
+  the optional build and install fields, including build restrictions, options,
+  platform options and install layout
+- [x] 3.3 Confirm `src/example/v0.1.0-0/package-manifest-nuget.json` and
+  `package-manifest-vcpkg.json` exercise package types, symbols format, target
+  frameworks, dependencies and registry variants
+- [x] 3.4 Confirm `src/example/v0.1.0-0/README.md` is the README template with
+  placeholders, optional markers and the Package, Artifacts and Tests sections
+
+## 4. Verification
+
+- [x] 4.1 Verify manifests in `src/example/v0.1.0-0` reference the matching
   schema files through relative `$schema` paths
-- [ ] 3.2 Validate the example manifests against the schemas and verify the
+- [x] 4.2 Validate the example manifests against the schemas and verify the
   negative cases from the spec (unknown catalog property, empty `artifacts`,
   git registry without `baseline`) are rejected

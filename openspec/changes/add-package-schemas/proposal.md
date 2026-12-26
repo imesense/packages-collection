@@ -26,10 +26,12 @@ per-artifact manifests, and tooling cannot reliably check or generate them.
   concrete examples.
 - Artifact manifest and schema names use a hyphen separator:
   `package-manifest-<type>.json` / `package-manifest-<type>.schema.json`.
+- Add the example package `src/example/v0.1.0-0/`: a fully populated main
+  manifest and CMake, NuGet and Vcpkg artifact manifests that exercise every
+  schema field, plus `README.md` as the package README template.
 
-Out of scope: manifest instances (Ogg package and the example package), the
-root catalog file, package READMEs, tests, build scripts, a `tools/` directory,
-checksums, Conan support.
+Out of scope: manifest instances for real packages, the root catalog file,
+package tests, build scripts, a `tools/` directory, checksums.
 
 ## Capabilities
 
@@ -37,6 +39,8 @@ checksums, Conan support.
 
 - `package-schemas`: JSON schemas (draft 2020-12) that define the structure of
   the package catalog, the main package manifest and artifact manifests.
+- `package-example`: a complete example package that exercises the schemas and
+  provides the package README template.
 
 ### Modified Capabilities
 
@@ -44,6 +48,6 @@ checksums, Conan support.
 
 ## Impact
 
-- New files under `schema/`.
+- New files under `schema/` and `src/example/v0.1.0-0/`.
 - Manifests reference these schemas through relative `$schema` paths.
 - Future manifests and tooling rely on these schemas as the validation contract.

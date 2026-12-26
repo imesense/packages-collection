@@ -34,7 +34,8 @@ containing `package-manifest.json`). Unknown properties SHALL be rejected.
 
 #### Scenario: Valid catalog entry
 
-- **WHEN** a catalog contains an entry with `id: "ogg"` and a package directory path
+- **WHEN** a catalog contains an entry with a kebab-case `id` and a package
+  directory path
 - **THEN** the entry validates against the catalog schema
 
 #### Scenario: Unknown property rejected

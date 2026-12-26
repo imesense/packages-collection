@@ -17,7 +17,7 @@ rely on it. Schemas use JSON Schema draft 2020-12 and live under `schema/`.
 **Non-Goals:**
 
 - Manifest instances, catalog contents, READMEs and tests (separate changes).
-- Checksums, build scripts, a `tools/` directory, Conan support.
+- Checksums, build scripts, a `tools/` directory.
 
 ## Decisions
 
@@ -36,6 +36,11 @@ rely on it. Schemas use JSON Schema draft 2020-12 and live under `schema/`.
   use `additionalProperties: false` and `id` uses a kebab-case pattern.
 - **Relative `$schema`**: manifests point to schemas via relative paths so the
   repository validates without network access; `$id` uses the GitHub raw URL.
+- **Example package as schema fixture**: `src/example/v0.1.0-0/` is a complete
+  package directory rather than a separate `schema/examples/` tree, so the same
+  files serve as the validation example, the README template and the reference
+  for new packages. Alternative: keep examples next to schemas, which duplicates
+  package layout conventions.
 
 ## Risks / Trade-offs
 
