@@ -1,0 +1,12 @@
+# Archived Changes
+
+Chronological list of archived OpenSpec changes, oldest first. Each directory
+is named `<YYYY-MM-DD>-<change-name>` by `openspec archive`.
+
+Append a new entry at the bottom when a change is archived. Use the archive
+directory name as the link text and point the link to the archived change
+proposal.
+
+## Changes
+
+- [`2026-12-26-add-common-package-schemas`](./2026-12-26-add-common-package-schemas/proposal.md) - package schemas and example package.

@@ -119,6 +119,14 @@ or other tool-specific examples in schema `description` fields.
 - Available OpenSpec skills: `openspec-propose`, `openspec-explore`,
   `openspec-apply-change`, `openspec-update-change`, `openspec-sync-specs`,
   `openspec-archive-change`.
+- Index files track OpenSpec artifacts and are updated on every archive:
+  - `openspec/changes/archive/README.md` - flat chronological list of archived
+    changes, oldest first; append an entry `- [\`<date>-<change-name>\`](./<date>-<change-name>/proposal.md) - <short summary>`
+    using the archive directory name with its date prefix;
+  - `openspec/specs/README.md` - flat list of applied capabilities in the order
+    they were added to the project, oldest first; append an entry when a change
+    introduces a new capability and update the description when its purpose
+    changes.
 
 ## Working rules
 

@@ -38,3 +38,4 @@ operations:
   archive:
     guidance:
       - Summarize what changed in schemas, manifests, READMEs and tests before finishing.
+      - After archiving, update openspec/changes/archive/README.md (append the change entry) and openspec/specs/README.md (add new capabilities or update descriptions).
