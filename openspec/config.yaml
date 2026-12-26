@@ -1,0 +1,40 @@
+schema: spec-driven
+
+# Project context (optional)
+# Add only constraints that should guide OpenSpec artifacts and workflows.
+# Include constraints an agent cannot infer by reading the code.
+# Keep general project documentation and discoverable codebase facts out.
+context: |
+  Read AGENTS.md first: it holds the repository layout, manifest conventions,
+  README rules and test structure.
+  - Write all OpenSpec artifacts in English.
+  - Manifests describe packages only: no build scripts, no tools directory.
+  - Keep JSON schemas, package manifests, the example package
+    (src/example/v0.1.0-0) and READMEs consistent with each other.
+  - Schema description fields must stay generic; never hardcode tool-specific
+    option names or examples.
+  - Artifact manifests use hyphenated names: package-manifest-<type>.json and
+    package-manifest-<type>.schema.json.
+  - Tests are standalone CMake projects under test/<package-id>/v<version>-<revision>/.
+
+# Per-artifact rules (optional)
+rules:
+  proposal:
+    - Name the manifests, schemas, READMEs and tests affected by the change.
+    - State what is out of scope (for example build scripts, checksums, tools).
+  specs:
+    - Express requirements in terms of manifest fields, schema constraints and
+      observable repository structure.
+  tasks:
+    - Keep tasks small and verifiable, grouped by schema, manifest, README and tests.
+    - Do not include git commit/push steps or build/test runs unless the user asked.
+
+# Per-operation guidance (optional)
+operations:
+  apply:
+    guidance:
+      - Follow AGENTS.md conventions and keep changes minimal and focused.
+      - Update schemas, example package and READMEs together with package manifests.
+  archive:
+    guidance:
+      - Summarize what changed in schemas, manifests, READMEs and tests before finishing.
