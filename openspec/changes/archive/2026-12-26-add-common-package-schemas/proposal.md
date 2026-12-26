@@ -37,9 +37,9 @@ package tests, build scripts, a `tools/` directory, checksums.
 
 ### New Capabilities
 
-- `package-schemas`: JSON schemas (draft 2020-12) that define the structure of
+- `common-package-schemas`: JSON schemas (draft 2020-12) that define the structure of
   the package catalog, the main package manifest and artifact manifests.
-- `package-example`: a complete example package that exercises the schemas and
+- `common-package-example`: a complete example package that exercises the schemas and
   provides the package README template.
 
 ### Modified Capabilities
