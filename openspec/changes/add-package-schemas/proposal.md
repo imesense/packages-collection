@@ -17,7 +17,7 @@ per-artifact manifests, and tooling cannot reliably check or generate them.
   manifest: package name, config, namespace, components, targets, optional build
   restrictions/options and optional install layout.
 - Add `schema/package-manifest-nuget.schema.json` for the NuGet artifact
-  manifest: id, version, feed, optional package types, symbols format, target
+  manifest: id, version, optional feeds, package types, symbols format, target
   frameworks and dependencies.
 - Add `schema/package-manifest-vcpkg.schema.json` for the Vcpkg artifact
   manifest: port, version, optional revision (port-version) and registry

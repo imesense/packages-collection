@@ -3,7 +3,10 @@
     "type": "nuget",
     "id": "ImeSense.ExamplePackage",
     "version": "1.2.3.0",
-    "feed": "https://api.nuget.org/v3/index.json",
+    "feeds": [
+        "https://api.nuget.org/v3/index.json",
+        "https://nuget.pkg.github.com/imesense/index.json"
+    ],
     "packageTypes": [
         "Dependency"
     ],

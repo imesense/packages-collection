@@ -86,10 +86,25 @@ SHALL be optional.
 
 ### Requirement: NuGet artifact schema
 
-`package-manifest-nuget.schema.json` SHALL require `type` const `nuget`, `id`,
-`version` and `feed` (URI), and define optional `packageTypes`, `symbols`
-(`format` enum `snupkg` or `symbols.nupkg`), `targetFrameworks` and
-`dependencies`.
+`package-manifest-nuget.schema.json` SHALL require `type` const `nuget`, `id`
+and `version`, and define optional `feeds` (non-empty array of unique URIs),
+`packageTypes`, `symbols` (`format` enum `snupkg` or `symbols.nupkg`),
+`targetFrameworks` and `dependencies`.
+
+#### Scenario: Multiple feeds
+
+- **WHEN** `feeds` lists several package feed URIs
+- **THEN** the manifest validates against the NuGet schema
+
+#### Scenario: Manifest without feeds
+
+- **WHEN** a NuGet manifest omits `feeds`
+- **THEN** the manifest validates against the NuGet schema
+
+#### Scenario: Empty feeds rejected
+
+- **WHEN** `feeds` is an empty array or contains duplicate URIs
+- **THEN** validation fails
 
 #### Scenario: Symbol package format
 

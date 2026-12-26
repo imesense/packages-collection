@@ -66,8 +66,8 @@ Artifact manifests:
   `presets`, `environment`, `options`, `platformOptions`) and optional `install`
   layout entries (`include`, `bin`, `lib`, `cmake`, `pkgconfig`, `share`, `doc`,
   `license`, `pdb`, `libexec`, `data`).
-- NuGet (`package-manifest-nuget.json`): `type`, `id`, `version`, `feed`, optional
-  `packageTypes`, `symbols` (`format`: `snupkg` or `symbols.nupkg`),
+- NuGet (`package-manifest-nuget.json`): `type`, `id`, `version`, optional
+  `feeds`, `packageTypes`, `symbols` (`format`: `snupkg` or `symbols.nupkg`),
   `targetFrameworks`, `dependencies`.
 - Vcpkg (`package-manifest-vcpkg.json`): `type`, `port`, `version`, optional
   `revision` (vcpkg `port-version`), `registry` with `type: "git"` (`url`,

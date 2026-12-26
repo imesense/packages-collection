@@ -6,8 +6,7 @@
     "required": [
         "type",
         "id",
-        "version",
-        "feed"
+        "version"
     ],
     "properties": {
         "type": {
@@ -21,9 +20,15 @@
             "type": "string",
             "minLength": 1
         },
-        "feed": {
-            "type": "string",
-            "format": "uri"
+        "feeds": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "description": "Package feeds where this package is published; may be omitted when the package is distributed outside feeds",
+            "items": {
+                "type": "string",
+                "format": "uri"
+            }
         },
         "packageTypes": {
             "type": "array",

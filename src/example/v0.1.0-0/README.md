@@ -66,7 +66,10 @@ and should be removed when not applicable to the package.
 
 - Package: `<id>`
 - Version: `<version>`
-- Feed: <feed>
+<!-- optional: feeds -->
+- Feeds:
+  - <feed>
+<!-- /optional -->
 <!-- optional: packageTypes -->
 - Package types:
   - <packageType>

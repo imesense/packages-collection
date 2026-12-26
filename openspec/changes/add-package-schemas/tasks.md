@@ -15,8 +15,8 @@
   `type` const `cmake` while keeping `build` restrictions and `install` entries
   optional
 - [x] 2.2 Confirm `schema/package-manifest-nuget.schema.json` parses and requires
-  `type` const `nuget`, `id`, `version`, `feed`, with `symbols.format` enum
-  `snupkg`/`symbols.nupkg`
+  `type` const `nuget`, `id`, `version`, with optional `feeds` (non-empty unique
+  array of URIs) and `symbols.format` enum `snupkg`/`symbols.nupkg`
 - [x] 2.3 Confirm `schema/package-manifest-vcpkg.schema.json` parses and requires
   `type` const `vcpkg`, `port`, `registry` with `git` (requires `baseline`) and
   `filesystem` (requires `path`) variants
